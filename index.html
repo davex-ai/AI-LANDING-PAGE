@@ -61,11 +61,37 @@
 
         .hero {
             display: flex;
+            flex-wrap: wrap;
+            z-index: 2;
+            position: relative;
+        }
+
+        .hero-text h4 span {
+            background-color: white;
+            color: #070f18;
+            border-radius: 20px;
+            font-size: 12px;
+            padding: 5px;
+        }
+
+        .hero-text p {
+            color: #D5D5D5;
+            font-size: 20px;
+            width: 700px;
         }
 
         .hero-text {
-            /* background: #000; */
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+
         }
+        .stars{
+            position: fixed;
+            z-index: 0;
+            margin: auto;
+         }
     </style>
 </head>
 
@@ -81,10 +107,13 @@
         </div>
         <div> <button>Join Waitlist</button></div>
     </nav>
-
+    <img class="stars" src="assets/Stars.png" alt="">
     <div class="hero">
         <div class="hero-text">
+            <h4><span> NEW</span> Latest integration just arrived</h4>
             <img src="/assets/Revolutionize Your Workflow with AI.png" alt="">
+            <p>Experience cutting-edge solutions designed to elevate productivity and deliver results like never before.
+            </p>
         </div>
         <div class="hero-image"><img src="assets/AI Model.png" alt=""></div>
     </div>
