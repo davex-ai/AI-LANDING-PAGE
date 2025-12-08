@@ -89,8 +89,25 @@
         }
         .stars{
             position: fixed;
+            z-index: -12;
+            /* margin-left: 20em; */
+            left: 20em;
+            top: 20em;
+         }
+         .light{
+            position: fixed;
             z-index: 0;
-            margin: auto;
+            left: 113em;
+            top: 27em;
+         }
+         .beam{
+            position: fixed;
+            z-index: -1;
+            left: 113em;
+            top: 27em;
+         }
+         .hero-image{
+            margin-right: 20px;
          }
     </style>
 </head>
@@ -107,14 +124,16 @@
         </div>
         <div> <button>Join Waitlist</button></div>
     </nav>
-    <img class="stars" src="assets/Stars.png" alt="">
     <div class="hero">
+        <img class="stars" src="assets/Stars.png" alt="">
         <div class="hero-text">
             <h4><span> NEW</span> Latest integration just arrived</h4>
             <img src="/assets/Revolutionize Your Workflow with AI.png" alt="">
             <p>Experience cutting-edge solutions designed to elevate productivity and deliver results like never before.
             </p>
         </div>
+        <img class="light" src="assets/Elements.png" alt="">
+        <img class="beam" src="assets/Beam.png" alt="">
         <div class="hero-image"><img src="assets/AI Model.png" alt=""></div>
     </div>
 </body>
